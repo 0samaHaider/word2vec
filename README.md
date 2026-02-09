@@ -17,7 +17,3 @@ A simple **Word2Vec (Skip-gram)** implementation in **Jupyter Notebook** using *
 ### Run
 
 Open the notebook and run all cells.
-
-> Learning-focused, not optimized.
-
----
